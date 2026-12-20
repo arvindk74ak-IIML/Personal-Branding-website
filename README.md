@@ -1,39 +1,42 @@
 # Arvind Kumar — Personal Branding Website
 
-A responsive, single-page personal portfolio built with plain HTML, CSS and JavaScript. No framework, package installation or build step is required.
+An accessible, responsive, single-page static portfolio with your supplied professional photo, detailed technical project profiles, career history, recognition, education, and downloadable PDF documents.
 
-## Files
-All files are in the repository root:
-- `index.html` — page content and metadata
-- `styles.css` — responsive visual design
-- `script.js` — navigation, project filters and copy-link interaction
-- `vercel.json` — simple Vercel URL configuration
+## Deploy to GitHub + Vercel
 
-## Run locally
-Open `index.html` in a browser. For a local development server, use VS Code Live Server or run:
+1. Extract the ZIP. Upload **all the files directly to the root** of a GitHub repository. Do not upload the ZIP itself or create a containing folder.
+2. In Vercel, select Add New > Project and import that repository.
+3. Choose the **Other** framework preset. Keep Root Directory at the repository root and leave Build Command empty. If an output directory is required, specify `.`.
+4. Deploy. Subsequent GitHub commits trigger new deployments.
 
-```bash
-python -m http.server 8000
-```
+There is no package.json, no build process, no API, no backend, and no external runtime dependencies.
 
-Then visit `http://localhost:8000`.
+## Files — all in the root
 
-## Deploy with GitHub and Vercel
-1. Create a new **public or private** GitHub repository.
-2. Upload the five files directly into the repository root. Do not place them in a subfolder.
-3. In Vercel, select **Add New → Project** and import the GitHub repository.
-4. Keep Framework Preset as **Other**.
-5. Set Build Command to **None** (or leave it empty).
-6. Set Output Directory to `.` if Vercel requests one. Do not set a Root Directory subfolder.
-7. Deploy.
+- index.html — website content and all project profiles
+- styles.css — responsive layout and style
+- script.js — mobile menu, filters, contact link copying and project navigation
+- profile-photo.webp — supplied professional photo
+- favicon.svg — personal initials icon
+- Arvind-Kumar-Public-CV.pdf — public-facing CV, with private personal details removed
+- Arvind-Kumar-Cover-Page.pdf — one-page recruiter profile and CV cover sheet
+- Arvind-Kumar-Cover-Letter.pdf — general-purpose cover letter
+- vercel.json — static deployment URL settings
+- README.md — instructions
 
-Every push to the connected GitHub branch will trigger a new deployment.
+## Local preview
 
-## Personalization before publishing
-- Verify all dates, role titles, project descriptions and award wording.
-- Add a professional headshot if desired. The current design uses an AK monogram and does not require an image asset.
-- Add a public business email or phone number only if you want it displayed. No unprovided contact details have been invented.
-- Add a PDF CV at the root and update the contact area with a CV download link if you want to publish one.
+Open index.html, or run `python -m http.server 8000` from the folder and browse to http://localhost:8000. The project filters, disclosure panels, and downloads work without a backend.
 
-## Notes
-This portfolio summarizes the experience and project exposure shared for the website. It avoids confidential project metrics and does not claim sole responsibility for team or project-wide achievements.
+## Update the site
+
+- Text, experience and project briefs: edit index.html.
+- Colors and layout: edit styles.css.
+- Photo: replace profile-photo.webp with your own photo, keeping the same filename.
+- CV, cover sheet and cover letter: replace the relevant PDF with the same filename.
+- The LinkedIn URL appears in index.html and script.js.
+- For social-sharing preview on your final domain, update the og:image metadata in index.html to a fully qualified URL to profile-photo.webp.
+
+**Privacy:** the CV provided in the ZIP is a reformatted public version derived from the supplied CV, supplemented by the supplied LinkedIn details and the earlier TCE-format CV. It excludes DOB, family details, residential address, phone and email. If you want to publish your original CV, replace Arvind-Kumar-Public-CV.pdf with your chosen version only after reviewing what personal information it discloses. Everything uploaded to Vercel is publicly accessible.
+
+**Review:** confirm employer/role dates, technical scope and qualifications before publishing. The career timeline uses the separate McNally employment periods in the supplied LinkedIn profile; the uploaded CV groups these periods. No confidential project documents are included. Sector filters can overlap (e.g., refinery water systems are both water and refinery projects).
